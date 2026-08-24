@@ -15,6 +15,7 @@ import MedicationTherapyPage from './pages/MedicationTherapyPage';
 import SuctionBlisterEpidermalGraftingPage from './pages/SuctionBlisterEpidermalGraftingPage';
 import MycellCellSuspensionPage from './pages/MycellCellSuspensionPage';
 import PrpAutologousEpidermalGraftingPage from './pages/PrpAutologousEpidermalGraftingPage';
+import SplitThicknessSkinGraftPage from './pages/SplitThicknessSkinGraftPage';
 import Excimer308nmLaserPage from './pages/Excimer308nmLaserPage';
 import NbUvbPage from './pages/NbUvbPage';
 import WofmannPhototherapyPage from './pages/WofmannPhototherapyPage';
@@ -105,6 +106,10 @@ function App() {
 
   if (path === '/treatments/prp-autologous-epidermal-grafting') {
     return <PrpAutologousEpidermalGraftingPage />;
+  }
+
+  if (path === '/treatments/split-thickness-skin-graft') {
+    return <SplitThicknessSkinGraftPage />;
   }
 
   if (path === '/treatments/308nm-excimer-laser') {

@@ -35,7 +35,7 @@ export default function ElectromagneticTherapyPage() {
               01 — Physical Therapy
             </p>
             <h1 className="font-serif text-4xl md:text-5xl text-navy-900 tracking-tight leading-tight">
-              Electromagnetic Therapy
+              ELF-EMF Therapy
             </h1>
             <p className="mt-5 text-navy-600 leading-relaxed">
               Electromagnetic therapy is used as a supportive physical modality to help improve the

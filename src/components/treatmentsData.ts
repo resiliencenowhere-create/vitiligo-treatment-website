@@ -9,6 +9,7 @@ import modernMedicationTherapyImg from '../assets/treatments/modern-medication-t
 import surgicalSbetImg from '../assets/treatments/surgical-sbet.png';
 import surgicalMycellImg from '../assets/treatments/surgical-mycell.png';
 import surgicalPrpGraftingImg from '../assets/treatments/surgical-prp-grafting.jpg';
+import surgicalAutologousEpidermalGraftingImg from '../assets/treatments/surgical-autologous-epidermal-grafting.png';
 import phototherapy308nmExcimerImg from '../assets/treatments/phototherapy-308nm-excimer.jpg';
 import phototherapyNbUvbImg from '../assets/treatments/phototherapy-nb-uvb.jpg';
 import phototherapyWoffmannImg from '../assets/treatments/phototherapy-woffmann.jpg';
@@ -16,8 +17,8 @@ import phototherapy236bLocalImg from '../assets/treatments/phototherapy-236b-loc
 import laserFractionalImg from '../assets/treatments/laser-fractional.jpg';
 import physicalElectromagneticTherapyImg from '../assets/treatments/physical-electromagnetic-therapy.jpg';
 import physicalRedBlueLightImg from '../assets/treatments/physical-red-blue-light.jpg';
-import physicalPhotonicEnergyImg from '../assets/treatments/physical-photonic-energy.jpg';
-import physicalPhotonicGuidedImg from '../assets/treatments/physical-photonic-guided.jpg';
+import physicalPhotonicEnergyImg from '../assets/treatments/physical-photonic-energy.png';
+import physicalPhotonicGuidedImg from '../assets/treatments/physical-photonic-guided.png';
 
 export interface TreatmentBlockData {
   name: string;
@@ -113,6 +114,11 @@ export const treatmentCategories: TreatmentCategoryData[] = [
         image: surgicalPrpGraftingImg,
         href: '/treatments/prp-autologous-epidermal-grafting',
       },
+      {
+        name: 'Split-Thickness Skin Graft (STSG)',
+        image: surgicalAutologousEpidermalGraftingImg,
+        href: '/treatments/split-thickness-skin-graft',
+      },
     ],
   },
   {
@@ -163,7 +169,7 @@ export const treatmentCategories: TreatmentCategoryData[] = [
     description: 'Energy-based approaches supporting circulation and cellular activity.',
     blocks: [
       {
-        name: 'Electromagnetic Therapy',
+        name: 'ELF-EMF Therapy',
         image: physicalElectromagneticTherapyImg,
         href: '/treatments/electromagnetic-therapy',
       },
